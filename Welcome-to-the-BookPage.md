@@ -1,0 +1,1 @@
+Once login to the website, when users have an option for search a book from the search bar. After click on a book from the results of the search page, they should be taken to a book page, with details about the book: its title, author, publication year, ISBN number, and any reviews that users have left for the book in the website.
