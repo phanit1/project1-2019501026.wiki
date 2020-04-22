@@ -2,7 +2,7 @@ In this search feature, if a user has logged in once, the user will be taken to 
 
 ***
 
-# Implementation
+## Implementation
 1. We are creating a search bar using form along with a search button.
 1. By this search bar we can give input of any key(isbn,title,author) by which we want to search a book.
 1. When we type a text of search key , it will search for books where the books details are equal to given search key
