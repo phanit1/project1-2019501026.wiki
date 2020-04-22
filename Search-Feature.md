@@ -4,13 +4,13 @@ In this search feature, if a user has logged in once, the user will be taken to 
 
 ## Implementation
 1. We are creating a search bar using form along with a search button.
-1. By this search bar we can give input of any key(isbn,title,author) by which we want to search a book.
-1. When we type a text of search key , it will search for books where the books details are equal to given search key
+1. By this search bar user can give input of any key(isbn,title,author) by which they want to search a book.
+1. When user type a text of search key , it will search for books where the books details are equal to given search key
 1. After user typed the search key, query, filter, or are used to get the details which are matched to search key
 1. Here or is used to search based on the type at a time
 1. filter is used to filter the given result
 1. query is used to return the details of books details which are matched with search key
-1. We will be implementing partial search also to make user to search easily and comfortably
+1. We will be implementing partial search also to make user to search book easily and comfortably
 1. For partial searching, like query will be used to get all likely results of the books
 1. Then all the books which are matched with search key are displayed and will be given to link to redirect to the book page to know more about a specific details of the book
 
