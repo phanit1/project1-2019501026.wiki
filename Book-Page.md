@@ -1,5 +1,7 @@
 When user login to this website, he/she will have an option to search a book from the search bar. After clicking on a book from the results of the search page, the user will be redirected to book page, which consists of details about that specific book: its title, author, publication year, ISBN number, and any reviews that users have left for the book in the website.
 
+***
+
 # Implementation
 1. Whenever user search for the book, there is an option to view book. Once user click on the view book option, we will show the specific book data in the book page URL.
 2. We implemented book method by taking the reference of ISBN.
